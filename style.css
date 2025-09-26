@@ -1,0 +1,37 @@
+body{
+    margin: 0;
+    color: #82a5ca;
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.btn{
+    background-color: white;
+padding:  6px 12px;
+font-weight: bold;
+
+border: none;
+}
+
+#hero{
+    background-image: url("images/universe.jpg");
+      background-size: cover;
+    padding: 10px 0 100px 0;
+}
+
+.txt{
+    font-family: "Orbitron", sans-serif;
+  
+}
+
+.cta{
+    text-decoration: underline;
+}
+
+#logo{
+   width: 20px;
+   
+}
